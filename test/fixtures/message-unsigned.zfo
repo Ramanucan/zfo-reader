@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<q:MessageDownloadResponse xmlns:q="http://isds.czechpoint.cz/v20/message" xmlns:p="http://isds.czechpoint.cz/v20">
+<q:dmReturnedMessage dmType="V">
+<p:dmDm>
+<p:dmID>9999001</p:dmID>
+<p:dbIDSender>abc1234</p:dbIDSender>
+<p:dmSender>Ukázkový úřad (smyšlený)</p:dmSender>
+<p:dmSenderAddress>Vzorová 1, 100 00 Praha 1</p:dmSenderAddress>
+<p:dmSenderType>10</p:dmSenderType>
+<p:dmRecipient>Jan Vzorový (smyšlená osoba)</p:dmRecipient>
+<p:dmRecipientAddress>Příkladová 22, 602 00 Brno</p:dmRecipientAddress>
+<p:dmAmbiguousRecipient>false</p:dmAmbiguousRecipient>
+<p:dmSenderOrgUnit/>
+<p:dmSenderOrgUnitNum/>
+<p:dbIDRecipient>xyz9876</p:dbIDRecipient>
+<p:dmRecipientOrgUnit/>
+<p:dmRecipientOrgUnitNum/>
+<p:dmToHands/>
+<p:dmAnnotation>Rozhodnutí ve věci č. 123/2026 &amp; poučení</p:dmAnnotation>
+<p:dmRecipientRefNumber/>
+<p:dmSenderRefNumber>UK-123/2026</p:dmSenderRefNumber>
+<p:dmRecipientIdent/>
+<p:dmSenderIdent>SPIS-42</p:dmSenderIdent>
+<p:dmLegalTitleLaw>500</p:dmLegalTitleLaw>
+<p:dmLegalTitleYear>2004</p:dmLegalTitleYear>
+<p:dmLegalTitleSect>19</p:dmLegalTitleSect>
+<p:dmLegalTitlePar/>
+<p:dmLegalTitlePoint/>
+<p:dmPersonalDelivery>false</p:dmPersonalDelivery>
+<p:dmAllowSubstDelivery>true</p:dmAllowSubstDelivery>
+<p:dmFiles>
+<p:dmFile dmMimeType="application/pdf" dmFileMetaType="main" dmFileDescr="rozhodnuti-ukazka.pdf">
+<p:dmEncodedContent>JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUg
+ODQyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCAyMjQgPj4Kc3RyZWFtCkJUIC9GMSAxNCBU
+ZiA2MCA3NjAgVGQgMTggVEwKKFVLQVpLQSAtIHNteXNsZW55IGRva3VtZW50KSBUaiBUKgooUm96
+aG9kbnV0aSBjLiAxMjMvMjAyNiBcKHZ5bXlzbGVueSBwcmlrbGFkXCkpIFRqIFQqCihUZW50byBz
+b3Vib3Igc2xvdXppIGplbiBrIHZ5emtvdXNlbmkgWkZPIGN0ZWNreS4pIFRqIFQqCihOZW9ic2Fo
+dWplIHphZG5lIHNrdXRlY25lIG9zb2JuaSB1ZGFqZS4pIFRqIFQqCkVUCmVuZHN0cmVhbQplbmRv
+YmoKNSAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9IZWx2
+ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAw
+MDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4IDAwMDAwIG4gCjAw
+MDAwMDAxMTUgMDAwMDAgbiAKMDAwMDAwMDI0MSAwMDAwMCBuIAowMDAwMDAwNTE2IDAwMDAwIG4g
+CnRyYWlsZXIKPDwgL1NpemUgNiAvUm9vdCAxIDAgUiA+PgpzdGFydHhyZWYKNjEzCiUlRU9GCg==
+</p:dmEncodedContent>
+</p:dmFile>
+<p:dmFile dmMimeType="text/plain" dmFileMetaType="enclosure" dmFileDescr="poznamka.txt">
+<p:dmEncodedContent>VWvDoXprb3bDoSB0ZXh0b3bDoSBwxZnDrWxvaGEuCsW9bHXFpW91xI1rw70ga8WvxYggw7pwxJts
+IMSPw6FiZWxza8OpIMOzZHkuCg==</p:dmEncodedContent>
+</p:dmFile>
+<p:dmFile dmMimeType="application/xml" dmFileMetaType="enclosure" dmFileDescr="data.xml">
+<p:dmXMLContent><data xmlns="urn:ukazka"><polozka>1</polozka></data></p:dmXMLContent>
+</p:dmFile>
+</p:dmFiles>
+</p:dmDm>
+<q:dmHash algorithm="SHA-256">bm90IGEgcmVhbCBoYXNoIC0gdWthemth</q:dmHash>
+<q:dmDeliveryTime>2026-03-02T09:15:00.000+01:00</q:dmDeliveryTime>
+<q:dmAcceptanceTime>2026-03-03T18:40:12.000+01:00</q:dmAcceptanceTime>
+<q:dmMessageStatus>6</q:dmMessageStatus>
+<q:dmAttachmentSize>3</q:dmAttachmentSize>
+</q:dmReturnedMessage>
+</q:MessageDownloadResponse>
