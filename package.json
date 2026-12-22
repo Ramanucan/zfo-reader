@@ -1,0 +1,38 @@
+{
+  "name": "zfo-reader",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Read Czech data box messages (.zfo, datová zpráva) and delivery notes: sender, recipient, dates, attachments. No dependencies; browser and Node.js 18+.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "zfo-reader": "./bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "zfo",
+    "datova-zprava",
+    "isds",
+    "datova-schranka",
+    "data-box",
+    "czech",
+    "pkcs7",
+    "cms"
+  ],
+  "author": "emirdesing",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
